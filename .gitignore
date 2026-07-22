@@ -1,0 +1,9 @@
+# Ignore compiled Python tracking files
+*.pyc
+__pycache__/
+
+# Ignore local database storage and system files
+*.db
+*.sqlite3
+.vscode/
+.DS_Store
